@@ -1,0 +1,28 @@
+/* The app's own colors, from engine/index.html. */
+:root { color-scheme: light dark; --bg: #f2f2f7; --cell: #fff; --label: #000; --label-2: #636368; --line: #c6c6c8; --tint: #22649e; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #000; --cell: #1c1c1e; --label: #fff; --label-2: #a8a8ae; --line: #3d3d40; --tint: #a9ccf5; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--label); font: 17px/1.5 -apple-system, system-ui, "Segoe UI", sans-serif; -webkit-text-size-adjust: 100%; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 20px; }
+header { padding-top: 24px; }
+header img { display: block; width: 159px; height: 60px; }
+@media (prefers-color-scheme: light) { header img { filter: invert(1) hue-rotate(180deg); } } /* the logo is white */
+h1 { margin: 40px 0 12px; font-size: 2rem; line-height: 1.15; text-wrap: balance; }
+h2 { margin: 32px 0 4px; font-size: 1.1rem; }
+p { margin: 4px 0 12px; overflow-wrap: anywhere; }
+a { color: var(--tint); }
+.quiet, footer { color: var(--label-2); font-size: .94rem; }
+footer { margin-top: 48px; padding-top: 16px; padding-bottom: 40px; border-top: 1px solid var(--line); }
+footer nav { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-bottom: 8px; }
+footer a { padding: 8px 0; }
+.lead { font-size: 1.15rem; }
+.home { display: grid; gap: 24px 40px; }
+figure { margin: 0; }
+figure img { display: block; width: 100%; max-width: 280px; height: auto; border-radius: 12px; background: #33475b; }
+figcaption { margin-top: 8px; }
+@media (min-width: 44rem) {
+  .home { grid-template: auto 1fr / 1fr 280px; }
+  .home figure { grid-area: 1 / 2 / 3; margin-top: 40px; }
+}
