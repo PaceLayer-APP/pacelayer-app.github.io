@@ -143,6 +143,12 @@ main h2 { margin: 32px 0 4px; font-size: 1.1rem; }
 .closer h2 { font-size: 2.4rem; }
 .closer .lead, .community .lead { max-width: 30rem; margin: 0 auto 24px; }
 .home .community { margin-top: 20px; }
+.join { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.join[hidden] { display: none; }
+.join input { flex: 1 1 220px; max-width: 320px; min-height: 52px; padding: 0 18px; border: 1.5px solid var(--label-2); border-radius: 16px; background: var(--bg); color: var(--label); font: inherit; }
+.join .btn { border: 0; font: inherit; font-weight: 600; cursor: pointer; }
+.join .btn:disabled { opacity: .5; }
+#joined { min-height: 1.5em; margin: 12px 0; font-weight: 600; }
 .social { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 
 .moves .reveal { opacity: 0; transform: translateY(20px); transition: opacity .6s, transform .6s cubic-bezier(.2,.8,.2,1); }

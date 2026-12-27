@@ -1,11 +1,11 @@
-# Read by Cloudflare Pages. static.cloudflareinsights.com is its Web Analytics, which signin.html keeps out. The pages also carry the Content-Security-Policy in a <meta> tag, so change both.
+# Read by Cloudflare Pages. static.cloudflareinsights.com is its Web Analytics, which signin.html keeps out. The pages also carry the Content-Security-Policy in a <meta> tag, so change both. The waitlist on the home page is the one thing that talks to Supabase.
 /*
   X-Frame-Options: DENY
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   Strict-Transport-Security: max-age=31536000
-  Content-Security-Policy: default-src 'none'; script-src 'self' https://static.cloudflareinsights.com 'sha256-A1sS52MwGkdbMc05hS+fR4FnNWKFGNsln5x/K8EGhaQ='; style-src 'self'; img-src 'self'; media-src 'self' blob:; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'none'; script-src 'self' https://static.cloudflareinsights.com 'sha256-A1sS52MwGkdbMc05hS+fR4FnNWKFGNsln5x/K8EGhaQ='; style-src 'self'; img-src 'self'; media-src 'self' blob:; connect-src 'self' https://upznieenptsrpybuzrlv.supabase.co; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
 
 # Only pacelayer.app belongs in search results.
 https://:project.pages.dev/*

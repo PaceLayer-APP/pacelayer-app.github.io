@@ -8,6 +8,23 @@ if (film) fetch(film.dataset.src).then((r) => (r.ok ? r.blob() : Promise.reject(
   if (calm) film.controls = true;
   else return film.play();
 }).catch(() => {});
+const join = document.querySelector('.join');
+// This key is public. It can only add an email, see supabase/migrations/20261230000000_waitlist.sql in the app's project.
+if (join) join.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const button = join.querySelector('button'), say = (text) => (document.getElementById('joined').textContent = text);
+  button.disabled = true;
+  say('One moment…');
+  const sent = await fetch('https://upznieenptsrpybuzrlv.supabase.co/rest/v1/waitlist', {
+    method: 'POST',
+    headers: { apikey: 'sb_publishable_LTyF6hmUIp_dDZxTQyLaDQ_BlNVRkbm', 'Content-Type': 'application/json', Prefer: 'return=minimal' },
+    body: JSON.stringify({ email: join.email.value.trim() }),
+  }).catch(() => null);
+  button.disabled = false;
+  if (!sent?.ok) return say(sent?.status === 400 ? 'Please check your email address.' : 'That did not work. Try again later, or write to support@pacelayer.app.');
+  join.hidden = true;
+  say('You\'re on the list.');
+});
 const watch = (list, seen, margin) => { const o = new IntersectionObserver((all) => all.forEach((x) => x.isIntersecting && seen(x.target)), { rootMargin: margin }); list.forEach((x) => o.observe(x)); };
 // Arrows for people with a mouse. A finger or a trackpad scrolls the rows by itself.
 for (const look of document.querySelectorAll('.look')) {
