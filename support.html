@@ -7,21 +7,29 @@
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 <body>
-<header><a href="index.html"><img src="logo.png" alt="PaceLayer home"></a></header>
+<header class="site"><a class="brand" href="index.html"><img src="logo.png" width="159" height="60" alt="PaceLayer home"></a>
+<nav class="wide" aria-label="Main"><a href="index.html#features">Features</a><a href="index.html#styles">Styles</a><a href="index.html#trivia">Trivia</a><a href="index.html#pricing">Pricing</a><a href="index.html#questions">Questions</a><a href="support.html">Support</a><a class="btn small" href="index.html#waitlist">Join the waitlist</a></nav>
+<details class="menu"><summary aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav aria-label="Menu"><a href="index.html#features">Features</a><a href="index.html#styles">Styles</a><a href="index.html#trivia">Trivia</a><a href="index.html#pricing">Pricing</a><a href="index.html#questions">Questions</a><a href="support.html">Support</a><a class="btn" href="index.html#waitlist">Join the waitlist</a></nav></details></header>
 <main>
 <h1>PaceLayer Support</h1>
 <!-- The same address is in privacy.html and engine/links.ts. -->
 <p>Email us at <a href="mailto:support@pacelayer.app">support@pacelayer.app</a>. Tell us your iPhone model and the version shown at the bottom of Settings. A screenshot helps.</p>
 <h2>Where do I get a workout file?</h2>
-<p>In Garmin Connect on the web, open the activity, tap the gear icon, then Export Original. Unzip the download to get the FIT file. In Strava on the web, open your activity, tap the three dots, then Export GPX. You can also connect Strava in the app.</p>
+<p>In Garmin Connect on the web, open the activity, tap the gear icon, then Export Original. Unzip the download to get the FIT file. In the COROS app, open the activity, tap the menu at the top right, then Export Data. In Strava on the web, open your activity, tap the three dots, then Export GPX. You can also connect Strava in the app. The same steps are in Studio, under How to get your activity file.</p>
 <h2>Does it work with Strava?</h2>
 <p>Yes. PaceLayer is compatible with Strava and shows you only your own activities. Strava import is free. PaceLayer is not made or endorsed by Strava.</p>
+<h2>It says Strava Connections Full</h2>
+<p>Strava limits how many people can connect to a new app. Until there is room, export a GPX file from Strava and pick it in Studio.</p>
 <h2>Where is my video?</h2>
 <p>Finished videos are saved to your camera roll. If nothing shows up, open the iPhone's Settings and check that PaceLayer may add to Photos.</p>
+<h2>How long can my video be?</h2>
+<p>4K works best up to 1 minute, 2K up to 2 minutes, and 1080p and 720p up to 5 minutes. These are tips, not limits. Free videos are up to 15 seconds, and you choose which part to keep.</p>
 <h2>My export stopped or failed</h2>
 <p>Keep PaceLayer open while it exports. iPhone pauses apps in the background, and the export goes on when you come back. Very large videos can use up the phone's memory. Close other apps, or choose 1080p.</p>
-<h2>I picked 2K or 4K and got 1080p</h2>
-<p>The video did not fit in your phone's memory, so PaceLayer made it in 1080p. Videos are also never enlarged, so a 1080p original stays 1080p.</p>
+<h2>I picked 4K and got 2K or 1080p</h2>
+<p>Your iPhone stopped the larger export, often because it ran low on memory. PaceLayer then tries 2K, and after that 1080p. Videos are also never enlarged, so a 1080p original stays 1080p.</p>
+<h2>I hear no sound in Trivia</h2>
+<p>Check the speaker icon at the top right of the Trivia tab, and turn off silent mode on your iPhone. The game never plays sound while a video is being made.</p>
 <h2>Do I need an account?</h2>
 <p>Only to connect Strava and to sync your presets. Everything else works without one.</p>
 <h2>How do I cancel or restore Pro?</h2>
@@ -29,9 +37,12 @@
 <h2>How do I delete my account?</h2>
 <p>Open Settings in PaceLayer, then Delete Account. This also deletes your synced presets. Deleting your account does not cancel a subscription, so cancel that first.</p>
 </main>
-<footer>
-<nav aria-label="Pages"><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms</a></nav>
-<p>PaceLayer by nazchrs. Compatible with Strava. Not made or endorsed by Strava, Garmin or Apple.</p>
-</footer>
+<footer class="site-foot"><div class="cols">
+<div class="about"><img src="logo.png" width="159" height="60" alt="PaceLayer"><p>Your workout stats, on your own video. Coming soon to the App Store.</p></div>
+<nav aria-label="Product"><h2>Product</h2><a href="index.html#features">Features</a><a href="index.html#styles">Styles</a><a href="index.html#trivia">Trivia</a><a href="index.html#pricing">Pricing</a></nav>
+<nav aria-label="Community"><h2>Community</h2><a href="https://www.instagram.com/pacelayer.app">Instagram</a><a href="https://www.tiktok.com/@pacelayer">TikTok</a><a href="https://www.facebook.com/61598014650934">Facebook</a></nav>
+<nav aria-label="Help and legal"><h2>Help and legal</h2><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms</a></nav>
+</div><p class="fine">PaceLayer by nazchrs. Compatible with Strava. Not made or endorsed by Strava, Garmin or Apple.</p></footer>
+<script src="site.js"></script>
 </body>
 </html>
