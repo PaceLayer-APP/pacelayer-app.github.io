@@ -5,7 +5,7 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   Strict-Transport-Security: max-age=31536000
-  Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-A1sS52MwGkdbMc05hS+fR4FnNWKFGNsln5x/K8EGhaQ='; style-src 'self'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-A1sS52MwGkdbMc05hS+fR4FnNWKFGNsln5x/K8EGhaQ='; style-src 'self'; img-src 'self'; media-src 'self' blob:; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
 
 # Only pacelayer.app belongs in search results.
 https://:project.pages.dev/*

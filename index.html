@@ -2,7 +2,7 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self' blob:; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://pacelayer.app/">
 <meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
@@ -32,7 +32,7 @@
 <p class="lead">Pick a <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="3"/><path d="m15 11 6-3v8l-6-3"/></svg>video</span>, add your <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg>workout</span>, and <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h9m5 0h2M4 16h2m5 0h9"/><circle cx="15.5" cy="8" r="2.5"/><circle cx="8.5" cy="16" r="2.5"/></svg>drag the stats</span> where you want them. Everything is made <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="3"/><path d="M11 18.5h2"/></svg>on your phone</span>.</p>
 <p class="cta"><a class="btn" href="#waitlist">Join the waitlist</a><span class="quiet">Coming soon to the App Store</span></p>
 <p class="quiet by">Developed by <b>nazchrs</b></p></div>
-<div class="stage"><div class="phone"><div class="screen"><div class="bar" aria-hidden="true"><span>9:41</span><i></i><span></span></div><video src="img/app.mp4" poster="img/step2.webp" width="660" height="1336" muted loop playsinline aria-label="PaceLayer on an iPhone: a video and a workout are added, then exported with the stats on top"></video></div></div></div></section>
+<div class="stage"><div class="phone"><div class="screen"><div class="bar" aria-hidden="true"><span>9:41</span><i></i><span></span></div><video data-src="img/app.mp4" poster="img/step2.webp" width="660" height="1336" muted loop playsinline aria-label="PaceLayer on an iPhone: a video and a workout are added, then exported with the stats on top"></video></div></div></div></section>
 <section class="three" id="features" aria-label="Features">
 <div class="card reveal"><div class="art" aria-hidden="true"><div class="mini rows"><span>GPX</span><span>FIT</span><span>Strava</span></div></div><h2>Use the workout you have</h2><p>Add a GPX or FIT file, or connect Strava and pick an activity.</p></div>
 <div class="card reveal"><div class="art" aria-hidden="true"><div class="mini tiles"><span><small>Pace</small><b>4:39</b></span><span><small>Heart rate</small><b>146</b></span></div></div><h2>Make it look like yours</h2><p>13 styles. Choose your stats and colors, then drag them into place.</p></div>
