@@ -9,6 +9,19 @@ if (film) fetch(film.dataset.src).then((r) => (r.ok ? r.blob() : Promise.reject(
   else return film.play();
 }).catch(() => {});
 const watch = (list, seen, margin) => { const o = new IntersectionObserver((all) => all.forEach((x) => x.isIntersecting && seen(x.target)), { rootMargin: margin }); list.forEach((x) => o.observe(x)); };
+// Arrows for people with a mouse. A finger or a trackpad scrolls the rows by itself.
+for (const look of document.querySelectorAll('.look')) {
+  const row = look.querySelector('ul'), turn = document.createElement('div'), name = look.querySelector('h3').textContent;
+  if (row.scrollWidth <= row.clientWidth) continue;
+  turn.className = 'turn';
+  turn.innerHTML = [['Back', 'm15 5-7 7 7 7'], ['More', 'm9 5 7 7-7 7']].map(([label, d]) => `<button type="button" aria-label="${label} in ${name}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg></button>`).join('');
+  const [back, more] = turn.children;
+  const show = () => { back.disabled = row.scrollLeft < 8; more.disabled = row.scrollLeft > row.scrollWidth - row.clientWidth - 8; };
+  [back, more].forEach((b, i) => b.addEventListener('click', () => row.scrollBy({ left: (i ? 1 : -1) * row.clientWidth * .7, behavior: calm ? 'auto' : 'smooth' })));
+  row.addEventListener('scroll', show, { passive: true });
+  show();
+  look.querySelector('.head').append(turn);
+}
 // The phone beside the steps shows the step in the middle of the window.
 const steps = [...document.querySelectorAll('.steps li')], screens = document.querySelectorAll('.steps .screen img');
 watch(steps, (li) => { const n = steps.indexOf(li); [steps, screens].forEach((s) => s.forEach((x, i) => x.classList.toggle('on', i === n))); }, '-45% 0px -45% 0px');

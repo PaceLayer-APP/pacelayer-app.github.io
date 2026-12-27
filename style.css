@@ -87,12 +87,24 @@ main h2 { margin: 32px 0 4px; font-size: 1.1rem; }
 .mini.lock { width: 76px; height: 76px; border-radius: 24px; background: #1c1c1e; color: #fff; align-items: center; justify-content: center; }
 .mini.lock svg { width: 38px; }
 
-.strip ul { list-style: none; margin: 0 calc(50% - 50vw); padding: 4px max(24px, calc(50vw - 516px)) 16px; display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding: 0 max(24px, calc(50vw - 516px)); scrollbar-width: none; }
-.strip li { flex: 0 0 262px; scroll-snap-align: start; padding-top: 24px; border-radius: 28px; overflow: hidden; background: #1c1c1e; color: #fff; text-align: center; }
-.strip h3 { font-size: 1.5rem; }
-.strip li p { margin: 4px 16px 18px; font-size: .94rem; color: #d1d1d6; }
-.strip img { display: block; width: 100%; height: auto; border-radius: 24px 24px 0 0; }
-.strip > p { text-align: center; }
+/* Every overlay style: one row per category, which scrolls sideways up to both edges of the window. */
+.strip { --edge: max(24px, calc(50vw - 516px)); text-align: center; }
+.jump { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 24px; }
+.jump a { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 18px; border-radius: 99px; background: var(--soft); color: var(--label); font-weight: 600; text-decoration: none; }
+.jump a:first-child { background: var(--tint); color: var(--on-tint); }
+.jump span { opacity: .7; font-weight: 500; font-variant-numeric: tabular-nums; }
+.look { margin-top: 48px; scroll-margin-top: 24px; text-align: left; }
+.look .head { display: flex; align-items: end; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
+.look h3 { font-size: 1.6rem; }
+.look p { margin: 4px 0 0; color: var(--label-2); }
+.look ul { list-style: none; margin: 0 calc(50% - 50vw); padding: 4px var(--edge) 12px; display: flex; gap: 16px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity; scroll-padding: 0 var(--edge); scrollbar-width: none; }
+.look li { flex: 0 0 232px; scroll-snap-align: start; }
+.look img { display: block; width: 100%; height: auto; border-radius: 24px; background: #1c1c1e; }
+.look h4 { margin: 10px 4px 0; font-size: 1rem; font-weight: 600; }
+.turn { display: flex; flex: none; gap: 8px; }
+.turn button { display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 50%; background: var(--soft); color: var(--label); cursor: pointer; }
+.turn button:disabled { opacity: .35; cursor: default; }
+.turn svg { width: 22px; }
 
 .steps { display: grid; grid-template-columns: 1fr 1.25fr; gap: 64px; }
 .hold { position: sticky; top: 40px; align-self: start; }
@@ -145,6 +157,9 @@ main h2 { margin: 32px 0 4px; font-size: 1.1rem; }
   .home { padding: 0 16px; }
   .home section { margin-top: 80px; }
   .home h2 { font-size: 1.8rem; }
+  .strip { --edge: 16px; }
+  .look li { flex-basis: min(200px, 56vw); }
+  .turn { display: none; } /* people swipe here */
   .home .hero { margin-top: 8px; grid-template-columns: 1fr; gap: 8px; text-align: center; }
   .hero .lead { margin-inline: auto; font-size: 1.15rem; }
   .cta { justify-content: center; }
