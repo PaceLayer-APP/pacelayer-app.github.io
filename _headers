@@ -1,5 +1,4 @@
-# Read by Cloudflare Pages only. GitHub Pages, which hosts the site now, ignores this file.
-# There the pages carry their own Content-Security-Policy and referrer rule in a <meta> tag.
+# Read by Cloudflare Pages. The pages also carry the Content-Security-Policy in a <meta> tag, so change both.
 /*
   X-Frame-Options: DENY
   X-Content-Type-Options: nosniff
@@ -7,3 +6,9 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   Strict-Transport-Security: max-age=31536000
   Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-A1sS52MwGkdbMc05hS+fR4FnNWKFGNsln5x/K8EGhaQ='; style-src 'self'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+
+# Only pacelayer.app belongs in search results.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
